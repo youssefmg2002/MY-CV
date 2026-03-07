@@ -1,0 +1,89 @@
+/* Main form container */
+main {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start; 
+    padding: 120px 20px 20px; 
+}
+
+/* Form */
+form {
+    background-color: white;
+    padding: 30px 35px;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.12);
+    width: 100%;
+    max-width: 380px;
+}
+
+/* Labels */
+label {
+    display: block;
+    margin-top: 12px;
+    font-size: 0.95rem;
+    color: #2c3e50;
+}
+
+/* Inputs */
+input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 0.95rem;
+    transition: all 0.3s ease;
+}
+
+/* Focus input */
+input:focus {
+    border-color: #62e4ea;
+    box-shadow: 0 0 6px rgba(98,228,234,0.4);
+    outline: none;
+}
+
+/* Submit button */
+button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 20px;
+    background-color: #62e4ea;
+    color: #2c3e50;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+button:hover {
+    background-color: #16a085;
+    color: white;
+}
+
+/* Form link */
+form p {
+    margin-top: 15px;
+    text-align: center;
+    font-size: 0.9rem;
+}
+
+form p a {
+    color: #62e4ea;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+form p a:hover {
+    color: #16a085;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+    form {
+        padding: 20px;
+        max-width: 90%;
+    }
+}

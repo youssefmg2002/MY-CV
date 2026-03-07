@@ -1,0 +1,52 @@
+/* Contact Grid */
+.contact-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+/* Contact Card */
+.contact-card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Hover Effect */
+.contact-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.12);
+}
+
+/* Card Title */
+.contact-card h3 {
+    margin-bottom: 10px;
+    color: #2c3e50;
+}
+
+/* Card Text */
+.contact-card p {
+    margin-bottom: 15px;
+    color: #555;
+    font-size: 0.95rem;
+}
+
+/* Card Button */
+.contact-card a {
+    display: inline-block;
+    text-decoration: none;
+    background: #62e4ea;
+    color: #2c3e50;
+    padding: 8px 16px;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+.contact-card a:hover {
+    background: #16a085;
+    color: white;
+}

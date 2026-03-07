@@ -1,0 +1,28 @@
+/* Profile Section */
+.profile {
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    transition: 0.3s ease;
+}
+
+.profile img {
+    width: 180px;
+    border-radius: 50%;
+    margin-bottom: 20px;
+    border: 4px solid #62e4ea;
+    transition: 0.3s ease;
+}
+
+.profile img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.profile p {
+    font-size: 1rem;
+    color: #2c3e50;
+    line-height: 1.5;
+}

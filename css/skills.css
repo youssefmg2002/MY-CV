@@ -1,0 +1,25 @@
+/* Skills Grid */
+.skills-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 20px;
+}
+
+/* Skill Card */
+.skill-card {
+    background: white;
+    padding: 20px;
+    text-align: center;
+    border-radius: 12px;
+    font-weight: 600;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, background 0.3s ease, color 0.3s ease;
+    cursor: default;
+}
+
+/* Hover Effect */
+.skill-card:hover {
+    transform: translateY(-6px);
+    background: #62e4ea;
+    color: #2c3e50;
+}
